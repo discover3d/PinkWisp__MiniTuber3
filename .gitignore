@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+.env*
+node_modules
+.DS_STORE
+target
+.env*
+node_modules
+.DS_STORE
+target
